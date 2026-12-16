@@ -47,7 +47,7 @@ class ContactsPage(BasePage):
         self.delete_action = delete["delete_action"]
         self.confirm_delete = delete["confirm_delete"]
         self.deleted_toast = delete["deleted_toast"]
-
+        
     @staticmethod
     def full_name(details: dict) -> str:
         """Name as Salesforce shows it in the list view, e.g. 'Jane Doe'."""
